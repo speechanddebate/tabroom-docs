@@ -7,8 +7,8 @@ slug: nationals-registration
 
 This is a guide for registering to Nationals as the coach of an
 attending school. For information about how to post Districts results as
-a District chair of a completed tournament series, see the [District
-Chair Nationals Guide](district-chair-nationals-guide).
+a District chair of a completed tournament series, see the [District](district-chair-nationals-guide)
+[Chair Nationals Guide](district-chair-nationals-guide).
 
 ### Your School Registration
 
@@ -30,7 +30,7 @@ same as your NSDA website account.
 Once you log in, you should see the National Tournament already listed
 under the tournaments you are registered for:
 
-<img src="/screenshots/1-FindingTournament.png"
+\<img src="/screenshots/1-FindingTournament.png"
 title="File:1-FindingTournament.png" />
 
 Click Enter on the right of the tournament.
@@ -81,7 +81,7 @@ Then, in the next section, you can download, fill out and then re-upload
 a scanned copy of the student's mandatory video and release form. You
 can also provide a phonetic pronunciation guide if you wish:
 
-<img src="/screenshots/6-ReleaseAndPronunciation.png"
+\<img src="/screenshots/6-ReleaseAndPronunciation.png"
 title="File:6-ReleaseAndPronunciation.png" />
 
 Next, for each entry (Mains and Supplementals) you will be asked to
@@ -131,17 +131,13 @@ your prefer to judge Congress (if you select this, changes are very high
 you will be pooled to Congress) and whether or not you are qualified and
 willing to serve as a Parliamentarian in Congress.
 
-If you select Policy or LD, a Paradigm questionnaire will appear at
-right. We are also striving this year to better track and promot the
-full range of diverse voices and viewpoints possible in judging,
-especially in elimination rounds. If you want to self identify as a
-Diverse judge you can do so on this screen. Any and all judges can
-optionally fill out the Diversity Questionnaire at right as well.
-Identifying as diversity enhancing will not change how much you have to
-judge, though it may change which rounds you are assigned for.
+If you select Policy, LD, PF or WSD, a Paradigm questionnaire will appear on the
+right. We are also striving to better track and promote the full range of viewpoints possible in judging, especially in elimination rounds. 
+
+We are asking all judges to complete an Experience Form. This form will allow judges to share how many years they have coached, served as a judge or been a competitor. 
 
 If you link the judge to a Tabroom.com account they will be able to fill
-out their own Paradigm Form and Diversity Questionnaire from their
+out their own Paradigm Form and Experience Form from their
 Tabroom account as well.
 
 Finally this year you may also self-nominate your judges for semifinals
@@ -153,7 +149,7 @@ pooled into a semi or final round because you self identified, failure
 to show up will count as bond forfeiture. So before self-nominating be
 sure you will be at the tournament on Thursday and Friday.
 
-<img src="/screenshots/10-AdditionalJudgeInfo.png"
+\<img src="/screenshots/10-AdditionalJudgeInfo.png"
 title="File:10-AdditionalJudgeInfo.png" />
 
 Once you save the judges you can click the Judges tab at the top, and/or
@@ -181,7 +177,7 @@ Choose each size you want and how many of that size and hit Save:
 Once you have saved a few orders, you can see and cancel your current
 order status at right:
 
-<img src="/screenshots/13-Concessions-Finished.png"
+\<img src="/screenshots/13-Concessions-Finished.png"
 title="File:13-Concessions-Finished.png" />
 
 #### Fees & Payments
@@ -199,7 +195,7 @@ accounting system and transfer you to the NSDA main website for payment,
 where you can pay via your normal methods that you've used to pay for
 memberships, etc.
 
-<img src="/screenshots/14-ViewFeesAndInvoice.png"
+\<img src="/screenshots/14-ViewFeesAndInvoice.png"
 title="File:14-ViewFeesAndInvoice.png" />
 
 If you have additional charges later on, such as through added entries
